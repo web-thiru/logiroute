@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: logiroute-bff
+
+  graphql:
+    graphiql:
+      enabled: true   # Enables the interactive UI playground at http://localhost:8081/graphiql
+    websocket:
+      path: /graphql  # Endpoint path for WebSocket subscription pipelines

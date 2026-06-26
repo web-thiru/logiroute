@@ -1,0 +1,12 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: logiroute-driver-service
+
+  # Connect to our live Redis container
+  data:
+    redis:
+      host: localhost
+      port: 6379

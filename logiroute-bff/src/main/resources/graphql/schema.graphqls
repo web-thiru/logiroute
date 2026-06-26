@@ -1,0 +1,23 @@
+# The Read Operations Menu
+type Query {
+    getOrderDetails(orderId: ID!): Order
+}
+
+# Real-time Event Stream
+type Subscription {
+    watchDriverLocation(driverId: ID!): DriverCoordinates
+}
+
+# Domain Types
+type Order {
+    id: ID!
+    status: String!
+    destinationAddress: String!
+    tenantId: String!
+}
+
+type DriverCoordinates {
+    driverId: ID!
+    latitude: Float!
+    longitude: Float!
+}
